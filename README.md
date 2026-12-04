@@ -361,8 +361,9 @@ MLflow integration
 Object storage support (Azure Blob/S3)
 Multi-class classification
 Automated reporting and dashboards
-Author
 
-Priya Kotera
+Author
+Kotera R Priya
+
 
 Airflow ML Inference Pipeline Project Capgemini Engineering  
