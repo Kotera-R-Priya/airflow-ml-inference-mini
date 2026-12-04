@@ -56,41 +56,6 @@ Airflow Tasks
 4)infer	Executes face detection and image classification
 5)evaluate_and_persist	Computes metrics and stores output CSV files
 
-Project Structure
-airflow-ml-inference-mini/
-│
-├── dags/
-│   └── ml_inference_pipeline.py
-│
-├── src/
-│   ├── __init__.py
-│   ├── downloader.py
-│   ├── face_detection.py
-│   ├── predictor.py
-│   ├── evaluator.py
-│   ├── classifier.py
-│   ├── classifier_predictor.py
-│   ├── video_processor.py
-│   ├── video_predictor.py
-│   ├── threshold_evaluator.py
-│   └── merge_predictions.py
-│
-├── data/
-│   ├── raw/
-│   ├── frames/
-│   └── processed/
-│
-├── outputs/
-│   ├── predictions.csv
-│   ├── classifier_predictions.csv
-│   ├── video_predictions.csv
-│   ├── metrics.csv
-│   ├── threshold_metrics.csv
-│   └── final_predictions.csv
-│
-├── sources.csv
-├── requirements.txt
-└── README.md
 
 Dataset
 sources.csv
@@ -363,6 +328,7 @@ Multi-class classification
 Automated reporting and dashboards
 
 Author
+
 Kotera R Priya
 
 
