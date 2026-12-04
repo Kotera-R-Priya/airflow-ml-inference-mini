@@ -1,0 +1,6 @@
+video_id,frame_name,face_presence_score,face_count,class_name,class_score,prediction
+7,sample_frame_1.jpg,1,1,not_cat,0,0
+7,sample_frame_2.jpg,1,1,not_cat,0,0
+7,sample_frame_3.jpg,1,1,not_cat,0,0
+7,sample_frame_4.jpg,1,1,not_cat,0,0
+7,sample_frame_5.jpg,1,1,not_cat,0,0

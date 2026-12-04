@@ -1,0 +1,14 @@
+id,file_name,actual_face_label,predicted_face_label,face_count,actual_class_label,class_name,class_score,prediction,video_id,frame_name,face_presence_score
+1,1.jpg,1.0,1.0,1,0.0,not_cat,0.0,0,,,
+2,2.jpg,1.0,1.0,3,0.0,not_cat,0.0,0,,,
+3,3.jpg,1.0,1.0,28,0.0,not_cat,0.0,0,,,
+4,4.jpg,0.0,0.0,0,1.0,not_cat,0.0,0,,,
+5,5.jpg,0.0,1.0,1,0.0,not_cat,0.0,0,,,
+6,6.jpg,0.0,0.0,0,0.0,not_cat,0.0,0,,,
+7,7.jpg,0.0,0.0,0,1.0,persian_cat,0.0268090814352035,1,,,
+8,8.jpg,0.0,1.0,1,1.0,tabby,0.9424421787261964,1,,,
+video,,,,1,,not_cat,0.0,0,7.0,sample_frame_1.jpg,1.0
+video,,,,1,,not_cat,0.0,0,7.0,sample_frame_2.jpg,1.0
+video,,,,1,,not_cat,0.0,0,7.0,sample_frame_3.jpg,1.0
+video,,,,1,,not_cat,0.0,0,7.0,sample_frame_4.jpg,1.0
+video,,,,1,,not_cat,0.0,0,7.0,sample_frame_5.jpg,1.0

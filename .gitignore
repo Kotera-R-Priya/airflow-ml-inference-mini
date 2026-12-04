@@ -1,0 +1,10 @@
+airflow_env/
+airflow_env_linux/
+.venv/
+
+.idea/
+
+__pycache__/
+*.pyc
+
+*.log

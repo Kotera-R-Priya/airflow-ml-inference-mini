@@ -1,0 +1,9 @@
+id,file_name,actual_face_label,predicted_face_label,face_count
+1,1.jpg,1,1,1
+2,2.jpg,1,1,3
+3,3.jpg,1,1,28
+4,4.jpg,0,0,0
+5,5.jpg,0,1,1
+6,6.jpg,0,0,0
+7,7.jpg,0,0,0
+8,8.jpg,0,1,1

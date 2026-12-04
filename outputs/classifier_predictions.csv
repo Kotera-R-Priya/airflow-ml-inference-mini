@@ -1,0 +1,9 @@
+id,actual_class_label,class_name,class_score,prediction
+1,0,not_cat,0.0,0
+2,0,not_cat,0.0,0
+3,0,not_cat,0.0,0
+4,1,not_cat,0.0,0
+5,0,not_cat,0.0,0
+6,0,not_cat,0.0,0
+7,1,persian_cat,0.02680911123752594,1
+8,1,tabby,0.9424420595169067,1

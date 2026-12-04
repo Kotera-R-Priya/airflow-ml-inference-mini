@@ -1,0 +1,10 @@
+id,url,type,face_label,class_label
+1,https://www.this-person-does-not-exist.com/img/avatar-gen2d108792ce94c5b6511d29310f3d2322.jpg,image,1,0
+2,https://www.thispersondoesnotexist.cc/this-person-does-not-exist.webp,image,1,0
+3,https://raineggplant.github.io/FEE4TV/static/images/teaser.jpg,image,1,0
+4,https://cdn2.thecatapi.com/images/b1.jpg,image,0,1
+5,https://images.dog.ceo/breeds/hound-afghan/n02088094_1003.jpg,image,0,0
+6,https://images.dog.ceo/breeds/retriever-golden/n02099601_3004.jpg,image,0,0
+7,https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg,image,0,1
+8,https://dinoanimals.com/wp-content/uploads/2023/03/Domestic-cat-12.jpg,image,0,1
+9,sample.mp4,video,1,0
