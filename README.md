@@ -13,7 +13,8 @@ Cat vs Not-Cat image classification using MobileNetV2
 Threshold-based evaluation
 Metrics generation
 Airflow DAG orchestration
-Architecture
+
+Architecture:
 sources.csv
      │
      ▼
@@ -34,8 +35,8 @@ evaluate_and_persist
      ▼
 Predictions & Metrics
 
-Airflow DAG
 
+Airflow DAG:
 The pipeline is implemented as an Airflow DAG:
 
 prepare_run_id
@@ -49,11 +50,12 @@ infer
 evaluate_and_persist
 
 Airflow Tasks
-Task	Descriptionprepare_run_id	Creates unique run identifier for lineage and tracking
-fetch_sources	Downloads image assets from URLs defined in sources.csv
-preprocess	Extracts deterministic frames from video sources
-infer	Executes face detection and image classification
-evaluate_and_persist	Computes metrics and stores output CSV files
+1)Task	Descriptionprepare_run_id	Creates unique run identifier for lineage and tracking
+2)fetch_sources	Downloads image assets from URLs defined in sources.csv
+3)preprocess	Extracts deterministic frames from video sources
+4)infer	Executes face detection and image classification
+5)evaluate_and_persist	Computes metrics and stores output CSV files
+
 Project Structure
 airflow-ml-inference-mini/
 │
@@ -118,7 +120,6 @@ Model
 OpenCV Haar Cascade
 
 haarcascade_frontalface_default.xml
-
 Output
 {
     face_presence_score: 1,
