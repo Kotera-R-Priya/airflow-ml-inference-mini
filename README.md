@@ -192,6 +192,17 @@ Pandas
 Scikit-learn
 Requests
 
+---------------------------------------------------------------------------------------------------------------------------
+
+
+Airflow_Dag_Success:
+
+<img width="1919" height="830" alt="image" src="https://github.com/user-attachments/assets/2cc513d4-896f-4f88-869f-6e8710dddda9" />
+
+
+---------------------------------------------------------------------------------------------------------------------------
+
+
 GITHUB REPOSITORY
 https://github.com/Kotera-R-Priya/airflow-ml-inference-mini
 
